@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowBoard — Mini Kanban</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Flow<span>Board</span> 📋</h1>
+      <p class="subtitle">Drag & drop tasks across columns — auto-saved locally</p>
+    </header>
+
+    <form id="taskForm" class="add-task">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Add a new task (e.g., Finish Web Tech lab report)..."
+        required
+      />
+      <button type="submit">+ Add Task</button>
+    </form>
+
+    <main class="board">
+      <section class="column" data-status="todo">
+        <div class="column-header">
+          <h2>To Do</h2>
+          <span class="count" id="count-todo">0</span>
+        </div>
+        <div class="task-list" id="todo"></div>
+      </section>
+
+      <section class="column" data-status="doing">
+        <div class="column-header">
+          <h2>Doing</h2>
+          <span class="count" id="count-doing">0</span>
+        </div>
+        <div class="task-list" id="doing"></div>
+      </section>
+
+      <section class="column" data-status="done">
+        <div class="column-header">
+          <h2>Done</h2>
+          <span class="count" id="count-done">0</span>
+        </div>
+        <div class="task-list" id="done"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
